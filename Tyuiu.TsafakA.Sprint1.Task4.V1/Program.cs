@@ -1,0 +1,1 @@
+﻿using System; using Tyuiu.TsafakA.Sprint1.Task4.V1.Lib; namespace Tyuiu.TsafakA.Sprint1.Task4.V1 { class Program { static void Main() { Console.Write("Введите x: "); double x=double.Parse(Console.ReadLine()); Console.WriteLine("Результат: "+new DataService().Calculate(x)); Console.ReadKey(); } } }

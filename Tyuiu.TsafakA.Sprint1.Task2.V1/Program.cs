@@ -1,0 +1,1 @@
+﻿using System; using Tyuiu.TsafakA.Sprint1.Task2.V1.Lib; namespace Tyuiu.TsafakA.Sprint1.Task2.V1 { class Program { static void Main() { Console.Write("Расстояние в километрах: "); int km=int.Parse(Console.ReadLine()); Console.WriteLine("Расстояние в милях: "+new DataService().ConvertKmToM(km).ToString("F3")); Console.ReadKey(); } } }
